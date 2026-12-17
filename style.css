@@ -1,0 +1,48 @@
+
+body {
+    background-color: salmon;
+    color: black;
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: flex-start;
+}
+
+nav a {
+    background-color: skyblue;
+    color: white;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: white;
+    color: salmon;
+}
+
+section {
+    background-color: blanchedalmond;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+}
+
+#presentation,
+#mon-parcours,
+#interets,
+#images {
+    border-left: 6px solid white;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
